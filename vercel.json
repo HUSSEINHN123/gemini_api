@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/gemini.js": {
+      "maxDuration": 60
+    },
+    "api/image.js": {
+      "maxDuration": 60
+    }
+  }
+}
